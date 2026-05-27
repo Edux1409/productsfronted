@@ -87,9 +87,14 @@ function NavbarUser() {
 
 
             <li className='ml-2 flex items-center'>
-              <IoPerson
-               size={30} />{user?.username}
-            </li>
+  <Link
+    to='/profile'
+    className="flex items-center gap-1 hover:bg-zinc-600 px-3 py-1 rounded-md transition-colors"
+  >
+    <IoPerson size={26} />
+    <span className="font-medium">{user?.username}</span>
+  </Link>
+</li>
         </ul>
     </nav>
     </div>
