@@ -16,7 +16,7 @@ function NavbarUser() {
     <div>
     <nav className="bg-zinc-700 my-3 flex justify-between
                      py-5 px-10 rounded-lg">
-        <Link to='/products'>
+        <Link to='/getallproducts'>
         <h1 className="text-2xl font-bold">Productos</h1>
         </Link>
         <ul className="flex gap-x-2">
@@ -48,7 +48,7 @@ function NavbarUser() {
           </MenuItem>
           <div className="my-1 h-1 bg-zinc-800" />
           <MenuItem>
-          <Link to = '/getallproducts'
+          <Link to = '/'
               onClick={()=>logout()}>
             <button className="group flex w-full items-center gap-2 rounded-lg px-3 py-1.5 data-focus:bg-white/10">
               <IoLogOutOutline size={30} className="size-4 fill-white/30" />
