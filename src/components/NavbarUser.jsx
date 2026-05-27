@@ -48,7 +48,7 @@ function NavbarUser() {
           </MenuItem>
           <div className="my-1 h-1 bg-zinc-800" />
           <MenuItem>
-          <Link to = '/'
+          <Link to = '/getallproducts'
               onClick={()=>logout()}>
             <button className="group flex w-full items-center gap-2 rounded-lg px-3 py-1.5 data-focus:bg-white/10">
               <IoLogOutOutline size={30} className="size-4 fill-white/30" />
