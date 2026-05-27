@@ -45,18 +45,15 @@ function NavbarAdmin() {
           </button>
           </MenuItem>
           <div className="my-1 h-px bg-white/5" />
-          <MenuItem>
-  <button
-    className="group flex w-full items-center gap-2 rounded-lg px-3 py-1.5 data-focus:bg-white/10"
-    onClick={() => {
-      logout();      // 1. Limpiamos el estado global
-      navigate('/'); // 2. Redirigimos
-    }}
-  >
-    <IoLogOut size={30} className="size-4 fill-white/30" />
-    <span className="bg-zinc-500 px-4 py-1 rounded-sm text-white">Salir</span>
-  </button>
-</MenuItem>
+         <MenuItem>
+          <Link to = '/'
+              onClick={()=>logout()}>
+            <button className="group flex w-full items-center gap-2 rounded-lg px-3 py-1.5 data-focus:bg-white/10">
+              <IoLogOutOutline size={30} className="size-4 fill-white/30" />
+              Salir
+          </button>
+          </Link>
+          </MenuItem>
 
         </MenuItems>
       </Menu>
