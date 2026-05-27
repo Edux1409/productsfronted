@@ -125,7 +125,7 @@ function Cart(  ) {
                           text-gray-900">Total de productos</div>
           <div className="flex justify-between items-center text-sm font-medium
                           text-gray-900">
-                            ${getTotalProducts}
+                            {getTotalProducts}
            </div>
         </div>
 
