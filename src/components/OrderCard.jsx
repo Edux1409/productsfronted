@@ -61,15 +61,15 @@ function OrderCard({order}) {
     }
   ];
 
-   if (order.paymentMethod?.method === 'card') {
+if (order.paymentMethod?.method === 'card') {
     const orderDetails = {
         label: 'Datos de envío',
         value: 'shipping',
         icon: <IoRocketOutline size={20} className='mr-2' />,
         content: <ShippingInfo
-            name={order.shippingAddress?.name}
-            address={order.shippingAddress?.address}
-            phone={order.shippingAddress?.phone}
+            name={order.paymentMethod?.shippingAddress?.name}
+            address={order.paymentMethod?.shippingAddress?.address}
+            phone={order.paymentMethod?.shippingAddress?.phone}
         />
     };
     tabs.push(orderDetails);
