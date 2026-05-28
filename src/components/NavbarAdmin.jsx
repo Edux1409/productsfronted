@@ -1,6 +1,6 @@
 import { Link, useNavigate } from "react-router"
 import { useAuth } from "../context/AuthContext";
-import { IoPerson, IoLogOut,
+import { IoPerson, IoLogOutOutline,
    IoChevronDownSharp, IoBagSharp, IoBagAdd,
   IoReceiptOutline } from 'react-icons/io5';
 import { Menu, MenuButton, MenuItem, MenuItems} from '@headlessui/react';
